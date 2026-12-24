@@ -214,9 +214,9 @@ Record the results of the actual browser tests before describing them as passed.
 ## Team
 
 **Project:** DataLab – Automated Data Analysis & Visualization Platform  
-**Team Members:** Add team member names and student IDs here.  
+**Team Members: Alaa Badry - Alaa Mamdouh. 
 **Course / Instructor:** Add course and instructor details here.
 
 ---
 
-*Developed as an academic project to demonstrate practical data analysis, preprocessing, visualization, and web application development using Python.*
+
